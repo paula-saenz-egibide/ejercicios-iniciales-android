@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Ejercicios</string>
+    <string name="ejercicio1">Ejecicicio 1</string>
+    <string name="ejercicio2">Ejecicicio 2</string>
+    <string name="ejercicio3">Ejecicicio 3</string>
+
+
+    <!-- Campos principales -->
+    <string name="nombre_apellidos">Nombre y apellidos</string>
+    <string name="edad">Soy mayor de edad</string>
+
+    <!-- Bebidas -->
+    <string name="cocacola">Coca cola</string>
+    <string name="kas_limon">Kas limón</string>
+    <string name="kas_naranja">Kas naranja</string>
+    <string name="red_bull">Red Bull</string>
+    <string name="cerveza">Cerveza</string>
+    <string name="vino">Vino</string>
+
+    <!-- Botón -->
+    <string name="comprar">COMPRAR</string>
+
+    <!-- errores -->
+    <string name="error_nombre_obligatorio">El nombre y apellidos son obligatorios</string>
+    <string name="error_mayor_edad">Debes ser mayor de edad para comprar alcohol</string>
+
+    <!-- ej2 -->
+    <string name="numero_tarjeta">Número tarjeta</string>
+    <string name="mes">mes</string>
+    <string name="anio">año</string>
+    <string name="cvv">cvv</string>
+    <string name="pagar">PAGAR</string>
+    <string name="toast_error_campos">ERROR: Revisa los campos en rojo</string>
+    <string name="toast_compra_exitosa">¡Compra realizada con éxito!</string>
+
+</resources>
